@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" role="img" aria-label="Repository statistics, waiting for first run">
+  <rect x="0.5" y="0.5" width="799" height="119" rx="10" fill="#0B0D14" stroke="#1A1F2E"/>
+  <text x="24" y="34" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#E6EDF3">Repository statistics</text>
+  <text x="24" y="62" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#8A94A6">Waiting for the first metrics run.</text>
+</svg>
