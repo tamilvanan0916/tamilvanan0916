@@ -1,20 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="152" viewBox="0 0 800 152" role="img" aria-label="Language distribution across public repositories">
-  <rect x="0.5" y="0.5" width="799" height="151" rx="10" fill="#0B0D14" stroke="#1A1F2E"/>
-  <text x="24" y="34" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#E6EDF3">Languages across public repositories</text>
-  <rect x="24" y="52" width="752" height="12" rx="6" fill="#131826"/>
-  <rect x="24.00" y="52" width="348.38" height="12" fill="#8B5CF6"/>
-  <rect x="372.38" y="52" width="292.08" height="12" fill="#00D9FF"/>
-  <rect x="664.46" y="52" width="57.69" height="12" fill="#00FF9C"/>
-  <rect x="722.15" y="52" width="42.13" height="12" fill="#E6EDF3"/>
-  <rect x="764.28" y="52" width="11.72" height="12" fill="#5B6B8C"/>
-  <rect x="24" y="93" width="10" height="10" rx="2" fill="#8B5CF6"/>
-  <text x="42" y="102" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Python 46.3%</text>
-  <rect x="214" y="93" width="10" height="10" rx="2" fill="#00D9FF"/>
-  <text x="232" y="102" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">TypeScript 38.8%</text>
-  <rect x="404" y="93" width="10" height="10" rx="2" fill="#00FF9C"/>
-  <text x="422" y="102" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">JavaScript 7.7%</text>
-  <rect x="594" y="93" width="10" height="10" rx="2" fill="#E6EDF3"/>
-  <text x="612" y="102" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">HTML 5.6%</text>
-  <rect x="24" y="117" width="10" height="10" rx="2" fill="#5B6B8C"/>
-  <text x="42" y="126" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">CSS 1.6%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="136" viewBox="0 0 880 136" role="img" aria-label="Languages, waiting for first run">
+  <rect x="0.5" y="0.5" width="879" height="135" rx="12" fill="#0B0D14" stroke="#1A1F2E"/>
+  <text x="36" y="36" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">Languages</text>
+  <text x="36" y="70" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#8A94A6">Waiting for the first metrics run.</text>
 </svg>

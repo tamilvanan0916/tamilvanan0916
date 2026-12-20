@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="196" viewBox="0 0 280 196" role="img" aria-label="CardioSense AI">
+  <rect x="0.5" y="0.5" width="279" height="195" rx="12" fill="#0B0D14" stroke="#1A1F2E"/>
+  <rect x="0" y="0" width="280" height="3" rx="1.5" fill="#8B5CF6"/>
+  <text x="20" y="44" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#F2F5F9">CardioSense AI</text>
+  <circle cx="264" cy="40" r="3.5" fill="#00FF9C">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="20" y="78" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8A94A6">AI-powered heart disease</text>
+  <text x="20" y="98" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8A94A6">prediction application.</text>
+  <text x="20" y="150" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#00FF9C">live demo</text>
+  <rect x="20" y="172" width="240" height="2" rx="1" fill="#1A1F2E"/>
+  <rect x="20" y="172" width="60" height="2" rx="1" fill="#8B5CF6">
+    <animate attributeName="x" values="20;200;20" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

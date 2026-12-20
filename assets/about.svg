@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="About me">
+  <rect x="0.5" y="0.5" width="879" height="209" rx="12" fill="#0B0D14" stroke="#1A1F2E"/>
+  <circle cx="770" cy="118" r="120" fill="#8B5CF6" opacity="0.08">
+    <animate attributeName="opacity" values="0.05;0.13;0.05" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="28" y="44" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F2F5F9">About Me</text>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#C9D1D9">
+    <text x="28" y="82">Aspiring Software Development Engineer, passionate about</text>
+    <text x="28" y="106">building innovative solutions in Web Development, AI and</text>
+    <text x="28" y="130">Cybersecurity. Always eager to learn, create and contribute to</text>
+    <text x="28" y="154">the developer community.</text>
+  </g>
+  <rect x="28" y="172" width="100" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.6"/>
+  <text x="78" y="189" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#C4B5FD">Dream Big</text>
+  <rect x="140" y="172" width="120" height="26" rx="13" fill="#00D9FF" fill-opacity="0.1" stroke="#00D9FF" stroke-opacity="0.5"/>
+  <text x="200" y="189" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#00D9FF">Code Better</text>
+  <rect x="272" y="172" width="136" height="26" rx="13" fill="#00FF9C" fill-opacity="0.08" stroke="#00FF9C" stroke-opacity="0.5"/>
+  <text x="340" y="189" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#00FF9C">Grow Together</text>
+  <rect x="694" y="66" width="150" height="96" rx="8" fill="#050505" stroke="#8B5CF6" stroke-opacity="0.75" stroke-width="1.5"/>
+  <rect x="668" y="164" width="202" height="8" rx="4" fill="#1A1F2E"/>
+  <rect x="706" y="80" width="64" height="5" rx="2.5" fill="#00D9FF"><animate attributeName="width" values="64;110;40;64" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="706" y="96" width="100" height="5" rx="2.5" fill="#8B5CF6"><animate attributeName="width" values="100;60;118;100" dur="2.6s" repeatCount="indefinite"/></rect>
+  <rect x="706" y="112" width="48" height="5" rx="2.5" fill="#00FF9C"><animate attributeName="width" values="48;96;70;48" dur="3.8s" repeatCount="indefinite"/></rect>
+  <rect x="706" y="128" width="84" height="5" rx="2.5" fill="#00D9FF" fill-opacity="0.6"><animate attributeName="width" values="84;40;90;84" dur="2.9s" repeatCount="indefinite"/></rect>
+  <rect x="706" y="144" width="30" height="5" rx="2.5" fill="#8B5CF6" fill-opacity="0.6"><animate attributeName="width" values="30;80;30" dur="2.2s" repeatCount="indefinite"/></rect>
+</svg>
