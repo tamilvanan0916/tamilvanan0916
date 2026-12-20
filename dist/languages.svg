@@ -1,5 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="136" viewBox="0 0 880 136" role="img" aria-label="Languages, waiting for first run">
-  <rect x="0.5" y="0.5" width="879" height="135" rx="12" fill="#0B0D14" stroke="#1A1F2E"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160" role="img" aria-label="Languages across public repositories">
+  <rect x="0.5" y="0.5" width="879" height="159" rx="12" fill="#0B0D14" stroke="#1A1F2E"/>
   <text x="36" y="36" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">Languages</text>
-  <text x="36" y="70" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#8A94A6">Waiting for the first metrics run.</text>
+  <rect x="36" y="56" width="808" height="12" rx="6" fill="#131826"/>
+  <rect x="36.00" y="56" width="374.32" height="12" fill="#8B5CF6"/>
+  <rect x="410.32" y="56" width="313.84" height="12" fill="#00D9FF"/>
+  <rect x="724.15" y="56" width="61.99" height="12" fill="#00FF9C"/>
+  <rect x="786.14" y="56" width="45.27" height="12" fill="#E6EDF3"/>
+  <rect x="831.41" y="56" width="12.59" height="12" fill="#5B6B8C"/>
+  <rect x="36" y="95" width="10" height="10" rx="2" fill="#8B5CF6"/>
+  <text x="54" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Python 46.3%</text>
+  <rect x="236" y="95" width="10" height="10" rx="2" fill="#00D9FF"/>
+  <text x="254" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">TypeScript 38.8%</text>
+  <rect x="436" y="95" width="10" height="10" rx="2" fill="#00FF9C"/>
+  <text x="454" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">JavaScript 7.7%</text>
+  <rect x="636" y="95" width="10" height="10" rx="2" fill="#E6EDF3"/>
+  <text x="654" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">HTML 5.6%</text>
+  <rect x="36" y="119" width="10" height="10" rx="2" fill="#5B6B8C"/>
+  <text x="54" y="128" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">CSS 1.6%</text>
 </svg>
