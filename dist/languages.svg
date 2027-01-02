@@ -2,19 +2,28 @@
   <rect x="0.5" y="0.5" width="879" height="159" rx="12" fill="#0B0D14" stroke="#1A1F2E"/>
   <text x="36" y="36" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#E6EDF3">Languages</text>
   <rect x="36" y="56" width="808" height="12" rx="6" fill="#131826"/>
-  <rect x="36.00" y="56" width="439.35" height="12" fill="#8B5CF6"/>
-  <rect x="475.35" y="56" width="149.48" height="12" fill="#00D9FF"/>
-  <rect x="624.83" y="56" width="116.22" height="12" fill="#00FF9C"/>
-  <rect x="741.05" y="56" width="83.67" height="12" fill="#E6EDF3"/>
-  <rect x="824.73" y="56" width="19.27" height="12" fill="#5B6B8C"/>
+  <rect x="36.00" y="56" width="367.29" height="12" fill="#8B5CF6"/>
+  <rect x="403.29" y="56" width="160.52" height="12" fill="#00D9FF"/>
+  <rect x="563.81" y="56" width="106.07" height="12" fill="#00FF9C"/>
+  <rect x="669.87" y="56" width="82.80" height="12" fill="#E6EDF3"/>
+  <rect x="752.68" y="56" width="59.37" height="12" fill="#5B6B8C"/>
+  <rect x="812.05" y="56" width="13.68" height="12" fill="#3A4256"/>
+  <rect x="825.73" y="56" width="9.37" height="12" fill="#8B5CF6"/>
+  <rect x="835.09" y="56" width="7.21" height="12" fill="#00D9FF"/>
   <rect x="36" y="95" width="10" height="10" rx="2" fill="#8B5CF6"/>
-  <text x="54" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Python 54.4%</text>
+  <text x="54" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Python 45.5%</text>
   <rect x="236" y="95" width="10" height="10" rx="2" fill="#00D9FF"/>
-  <text x="254" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">JavaScript 18.5%</text>
+  <text x="254" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Dart 19.9%</text>
   <rect x="436" y="95" width="10" height="10" rx="2" fill="#00FF9C"/>
-  <text x="454" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">HTML 14.4%</text>
+  <text x="454" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">JavaScript 13.1%</text>
   <rect x="636" y="95" width="10" height="10" rx="2" fill="#E6EDF3"/>
-  <text x="654" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">TypeScript 10.4%</text>
+  <text x="654" y="104" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">HTML 10.2%</text>
   <rect x="36" y="119" width="10" height="10" rx="2" fill="#5B6B8C"/>
-  <text x="54" y="128" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">CSS 2.4%</text>
+  <text x="54" y="128" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">TypeScript 7.3%</text>
+  <rect x="236" y="119" width="10" height="10" rx="2" fill="#3A4256"/>
+  <text x="254" y="128" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">CSS 1.7%</text>
+  <rect x="436" y="119" width="10" height="10" rx="2" fill="#8B5CF6"/>
+  <text x="454" y="128" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">C++ 1.2%</text>
+  <rect x="636" y="119" width="10" height="10" rx="2" fill="#00D9FF"/>
+  <text x="654" y="128" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">CMake 0.9%</text>
 </svg>
